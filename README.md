@@ -4,6 +4,12 @@ This project is a fully working **Multi-AZ web application** running across **2 
 
 ---
 
+## Architecture
+
+![Architecture](https://raw.githubusercontent.com/syedshaaharham/AutoScalingGroup/main/ASG_Architecture.png)
+
+---
+
 ## What I Built
 
 A web app deployed across 2 AZs with an ALB distributing traffic and an ASG managing EC2 instances. Then I terminated an instance mid-traffic to see what would actually happen.
